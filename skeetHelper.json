@@ -14691,6 +14691,95 @@
       "grenade": {
         "jump": true
       }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -4.613713,
+        96.961205
+      ],
+      "position": [
+        1213.96875,
+        489.04538,
+        -151.96875
+      ],
+      "name": "Heaven",
+      "description": "T | from Water | walk+jump",
+      "grenade": {
+        "run": 6,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.819866,
+        80.032196
+      ],
+      "position": [
+        743.027832,
+        402.617706,
+        -151.96875
+      ],
+      "name": "Heaven",
+      "description": "T | from Door | walk",
+      "grenade": {
+        "run": 8,
+        "run_speed": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        0.736673,
+        75.316788
+      ],
+      "position": [
+        -1663.969238,
+        -63.96875,
+        0.03125
+      ],
+      "name": "B Site",
+      "description": "T | from Ruins | run",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -17.127354,
+        80.33149
+      ],
+      "position": [
+        -1663.97583,
+        -63.863831,
+        0.03125
+      ],
+      "name": "Back Site",
+      "description": "T | from Ruins | run",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -0.266833,
+        126.075073
+      ],
+      "position": [
+        381.972504,
+        520.03125,
+        -31.669521
+      ],
+      "name": "Connector",
+      "description": "T | from Mid Doors | run+jump | bounce",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
     }
   ],
   "de_whistle": [
@@ -48681,6 +48770,166 @@
       "name": "Suicide",
       "description": "CT | from CT Mid",
       "grenade": {
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -17.063578,
+        129.256088
+      ],
+      "position": [
+        39.035465,
+        308.027435,
+        -0.35989
+      ],
+      "name": "XBox",
+      "description": "T | from Top Mid | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -25.430794,
+        43.542336
+      ],
+      "position": [
+        860.03125,
+        790.03064,
+        1.400719
+      ],
+      "name": "A Cross",
+      "description": "T | from Long Doors | run | bounce",
+      "grenade": {
+        "run": 12
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -25.719137,
+        42.400642
+      ],
+      "position": [
+        1091.901123,
+        1044.437134,
+        -2.607014
+      ],
+      "name": "A Cross",
+      "description": "T | from A Long | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -6.822823,
+        -153.165176
+      ],
+      "position": [
+        279.269379,
+        2333.712402,
+        -120.416878
+      ],
+      "name": "Mid Doors",
+      "description": "CT | from CT Spawn | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        5.053672,
+        42.679295
+      ],
+      "position": [
+        860.031311,
+        790.03125,
+        1.400658
+      ],
+      "name": "A Cross",
+      "description": "T | from Long Doors | run+jump | bounce",
+      "grenade": {
+        "run": 18,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -4.921763,
+        -162.729691
+      ],
+      "position": [
+        -337.031372,
+        2423.96875,
+        -91.873589
+      ],
+      "name": "B Tunnels",
+      "description": "CT | from CT Mid | walk+jump",
+      "grenade": {
+        "run": 6,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -11.958887,
+        123.940094
+      ],
+      "position": [
+        707.96875,
+        -395.96875,
+        7.938614
+      ],
+      "name": "CT Mid",
+      "description": "T | from Outside Long | run+jump | bounce",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -21.032921,
+        91.71209
+      ],
+      "position": [
+        -982.031311,
+        -638.03125,
+        128.156815
+      ],
+      "name": "Window",
+      "description": "T | from T Spawn | walk+jump",
+      "grenade": {
+        "run": 10,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -20.092907,
+        113.310181
+      ],
+      "position": [
+        -149.03125,
+        1141.5979,
+        -0.859165
+      ],
+      "name": "B Doors",
+      "description": "T | from Catwalk | run+jump | bounce",
+      "grenade": {
+        "run": 10,
         "jump": true
       }
     }
@@ -168916,6 +169165,170 @@
       "grenade": {
         "jump": true
       }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -41.441616,
+        52.16116
+      ],
+      "position": [
+        -858.96875,
+        450.638672,
+        -28.586803
+      ],
+      "name": "CT",
+      "description": "T | from T Spawn | walk+jump",
+      "grenade": {
+        "run": 6,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -7.477009,
+        -44.1339
+      ],
+      "position": [
+        844.308533,
+        711.96875,
+        96.03125
+      ],
+      "name": "Arches",
+      "description": "T | from Mid | run+jump | bounce",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -28.17341,
+        4.345131
+      ],
+      "position": [
+        -859.968384,
+        612.104187,
+        -23.686516
+      ],
+      "name": "Arch",
+      "description": "T | from T Spawn | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -35.099102,
+        9.93428
+      ],
+      "position": [
+        -858.96875,
+        450.685059,
+        -28.590866
+      ],
+      "name": "Library",
+      "description": "T | from T Spawn | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -22.802721,
+        -9.430901
+      ],
+      "position": [
+        -850.980286,
+        787.96875,
+        -23.888451
+      ],
+      "name": "Boiler",
+      "description": "T | from T Spawn | walk+jump",
+      "grenade": {
+        "run": 10,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -18.382776,
+        85.919334
+      ],
+      "position": [
+        369.45871,
+        1664.051758,
+        132.581055
+      ],
+      "name": "Coffins",
+      "description": "T | from Banana | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.400927,
+        -140.113419
+      ],
+      "position": [
+        2493.000732,
+        2090.000732,
+        132.27272
+      ],
+      "name": "Bottom Mid #2",
+      "description": "CT | from CT Spawn 2 | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -27.160704,
+        -140.273193
+      ],
+      "position": [
+        2397,
+        2079,
+        132.637955
+      ],
+      "name": "Bottom Mid #4",
+      "description": "CT | from CT Spawn 4 | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.360291,
+        -137.643967
+      ],
+      "position": [
+        2456.830078,
+        2153.159912,
+        132.063141
+      ],
+      "name": "Bottom Mid #3",
+      "description": "CT | from CT Spawn 3 | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
     }
   ],
   "de_memento": [
@@ -190068,6 +190481,132 @@
       ],
       "name": "Monster",
       "description": "CT | from Pit"
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -4.439518,
+        131.4608
+      ],
+      "position": [
+        -244.070679,
+        -1128.766357,
+        21.543167
+      ],
+      "name": "Heaven",
+      "description": "T | from Outside Monster | run+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -22.432653,
+        148.587875
+      ],
+      "position": [
+        -418.03125,
+        -2395.46875,
+        156.03125
+      ],
+      "name": "Bathroom",
+      "description": "T | from T Spawn | walk+jump",
+      "grenade": {
+        "run": 6,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -19.816261,
+        141.191757
+      ],
+      "position": [
+        -432.03125,
+        -2681.968506,
+        156.03125
+      ],
+      "name": "Top Connector",
+      "description": "T | from T Spawn | run+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -0.828387,
+        -124.797096
+      ],
+      "position": [
+        -2471.004395,
+        -765.182251,
+        436.037567
+      ],
+      "name": "Fountain",
+      "description": "CT | from Bathroom | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -9.390996,
+        -122.921173
+      ],
+      "position": [
+        -2186.286865,
+        -670.68927,
+        390.400146
+      ],
+      "name": "Fountain",
+      "description": "CT | from Mid | run",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -28.950766,
+        87.464325
+      ],
+      "position": [
+        -2351.96875,
+        -815.968628,
+        393.195465
+      ],
+      "name": "Mid A Site",
+      "description": "T | from Divider | run+jump (mid)",
+      "grenade": {
+        "run": 10,
+        "jump": true,
+        "strength": 0.5
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -5.278607,
+        83.863144
+      ],
+      "position": [
+        -2424.757324,
+        -1402.369629,
+        436.19278
+      ],
+      "name": "Mid A Site",
+      "description": "T | from Top Connector | run+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
     }
   ],
   "de_dogtown": [
@@ -258685,6 +259224,132 @@
       ],
       "name": "A Main",
       "description": "CT | from Connector"
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -16.880449,
+        25.797894
+      ],
+      "position": [
+        -1145.970459,
+        -1175.142212,
+        -102.128754
+      ],
+      "name": "Left Bomb",
+      "description": "T | from Halls | walk",
+      "grenade": {
+        "run": 8,
+        "run_speed": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -30.189196,
+        -35.560272
+      ],
+      "position": [
+        -747.970398,
+        -257.911865,
+        19.326836
+      ],
+      "name": "Left A Bomb",
+      "description": "T | from Radio | walk",
+      "grenade": {
+        "run": 8,
+        "run_speed": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.247772,
+        -57.820217
+      ],
+      "position": [
+        -842.868103,
+        1511.315796,
+        -212.19809
+      ],
+      "name": "Deep Connector",
+      "description": "T | from Outside T Spawn | walk+jump",
+      "grenade": {
+        "run": 6,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -15.222467,
+        -114.420395
+      ],
+      "position": [
+        1279.96814,
+        1743.96875,
+        -212.541443
+      ],
+      "name": "Back Ivey",
+      "description": "T | from Pigeons | run | bounce",
+      "grenade": {
+        "run": 12
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -12.123582,
+        11.757102
+      ],
+      "position": [
+        -1146.968628,
+        -1175.668945,
+        -102.128754
+      ],
+      "name": "Connector",
+      "description": "T | from Halls | run",
+      "grenade": {
+        "run": 12
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        11.957984,
+        25.097015
+      ],
+      "position": [
+        -1146.967407,
+        -1175.698853,
+        -102.128754
+      ],
+      "name": "Back Left Bomb",
+      "description": "T | from Halls | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        3.73399,
+        120.77047
+      ],
+      "position": [
+        419.574432,
+        -657.862488,
+        -216.128754
+      ],
+      "name": "A Main",
+      "description": "CT | from Connector | run+jump (mid)",
+      "grenade": {
+        "run": 12,
+        "jump": true,
+        "strength": 0.5
+      }
     }
   ],
   "de_vertigo": [
@@ -294938,6 +295603,130 @@
       "description": "T | from Ramp",
       "grenade": {
         "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -11.530025,
+        144.646225
+      ],
+      "position": [
+        -656.922302,
+        -1016.96875,
+        11645.726562
+      ],
+      "name": "A Site",
+      "description": "T | from Ramp | walk+jump",
+      "grenade": {
+        "run": 6,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -26.761667,
+        -83.484726
+      ],
+      "position": [
+        -897.03125,
+        342.966553,
+        11776.03125
+      ],
+      "name": "A Ramp",
+      "description": "CT | from CT Mid | run | bounce",
+      "grenade": {
+        "run": 12
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        0.430068,
+        166.593002
+      ],
+      "position": [
+        -1680.030518,
+        -55.781738,
+        11776.03125
+      ],
+      "name": "Top Mid",
+      "description": "T | from Mid | run+jump | bounce",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.636806,
+        -133.699081
+      ],
+      "position": [
+        -2146.03125,
+        780.96875,
+        11744.03125
+      ],
+      "name": "Bottom B Main",
+      "description": "CT | from B Site | walk | bounce",
+      "grenade": {
+        "run": 4,
+        "run_speed": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -25.871841,
+        -84.073532
+      ],
+      "position": [
+        -919.029541,
+        63.478916,
+        11776.03125
+      ],
+      "name": "A Ramp",
+      "description": "CT | from A Conn | run | bounce",
+      "grenade": {
+        "run": 12
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -3.479188,
+        45.762978
+      ],
+      "position": [
+        -638.225769,
+        -1358.971558,
+        11649.523438
+      ],
+      "name": "Elevator",
+      "description": "T | from Ramp | run+jump | bounce",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -21.870564,
+        -85.694893
+      ],
+      "position": [
+        -937.743347,
+        54.356895,
+        11775.871094
+      ],
+      "name": "Bottom Ramp",
+      "description": "CT | from Elevator | run | bounce",
+      "grenade": {
+        "run": 12
       }
     }
   ],
@@ -377841,16 +378630,16 @@
     {
       "weapon": "weapon_smokegrenade",
       "viewangles": [
-        -46.432678,
-        -170.927353
+        -45.6,
+        -170.8578
       ],
       "position": [
-        1216.000122,
-        -307.000244,
-        -164.814453
+        1224,
+        -238,
+        -165
       ],
       "name": "Window #6",
-      "description": "T | from T Spawn 6 | W+jump",
+      "description": "T | from T Spawn 6 (step right) | W+jump",
       "grenade": {
         "run": 0,
         "jump": true
@@ -377859,16 +378648,16 @@
     {
       "weapon": "weapon_smokegrenade",
       "viewangles": [
-        -45.47982,
-        -164.376617
+        -42.34,
+        -164.5368
       ],
       "position": [
-        1135.997314,
-        32.00264,
-        -164.788452
+        1228,
+        32,
+        -166.5
       ],
       "name": "Window #7",
-      "description": "T | from T Spawn 7 | W+jump",
+      "description": "T | from T Spawn 7 (step back) | W+jump",
       "grenade": {
         "run": 0,
         "jump": true
@@ -377881,12 +378670,12 @@
         -166.298752
       ],
       "position": [
-        1136.049194,
-        -63.972839,
-        -164.699768
+        1241,
+        -39,
+        -166.5
       ],
       "name": "Window #8",
-      "description": "T | from T Spawn 8 | W+jump",
+      "description": "T | from T Spawn 8 (step back) | W+jump",
       "grenade": {
         "run": 0,
         "jump": true
@@ -377899,12 +378688,12 @@
         -168.192429
       ],
       "position": [
-        1136.052612,
-        -160.017456,
-        -164.667618
+        1254,
+        -135,
+        -166.8
       ],
       "name": "Window #9",
-      "description": "T | from T Spawn 9 | W+jump",
+      "description": "T | from T Spawn 9 (step back) | W+jump",
       "grenade": {
         "run": 0,
         "jump": true
@@ -377913,16 +378702,16 @@
     {
       "weapon": "weapon_smokegrenade",
       "viewangles": [
-        -27.582813,
-        -171.1586
+        -44.04,
+        -170.7826
       ],
       "position": [
-        1135.99585,
-        -256,
-        -164.836365
+        1254,
+        -230,
+        -166.8
       ],
       "name": "Window #10",
-      "description": "T | from T Spawn 10 | W+jump",
+      "description": "T | from T Spawn 10 (step back) | W+jump",
       "grenade": {
         "run": 0,
         "jump": true
@@ -377950,25 +378739,6 @@
     {
       "weapon": "weapon_smokegrenade",
       "viewangles": [
-        -37.23634,
-        -164.365341
-      ],
-      "position": [
-        1422.940796,
-        36.431194,
-        -167.96875
-      ],
-      "name": "Mid Window (Cross)",
-      "description": "T | from T Spawn Trash | D+jump",
-      "grenade": {
-        "run": 32,
-        "run_yaw": -90,
-        "jump": true
-      }
-    },
-    {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
         -28.899673,
         -162.632782
       ],
@@ -377984,25 +378754,6 @@
         "run_yaw": -90,
         "jump": true
       }
-    },
-    {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
-        -24.193808,
-        -166.485611
-      ],
-      "position": [
-        1422.96875,
-        34.830574,
-        -167.96875
-      ],
-      "name": "Mid Window (Crouch)",
-      "description": "T | from T Spawn Trash | crouch W+jump",
-      "grenade": {
-        "run": 15,
-        "jump": true
-      },
-      "duck": true
     },
     {
       "weapon": "weapon_smokegrenade",
@@ -378038,6 +378789,96 @@
       "description": "T | from T Roof | W+jump",
       "grenade": {
         "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -11.649335,
+        79.804436
+      ],
+      "position": [
+        16.085663,
+        -2360.043701,
+        -39.96875
+      ],
+      "name": "Jungle And Connector",
+      "description": "T | from Palace | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -10.288829,
+        -0.824492
+      ],
+      "position": [
+        -2268.780029,
+        587.176758,
+        -157.046051
+      ],
+      "name": "Back Apts",
+      "description": "CT | from B Site | run+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        9.616787,
+        81.495911
+      ],
+      "position": [
+        -1951.96875,
+        -666.263,
+        -167.967239
+      ],
+      "name": "Apts",
+      "description": "CT | from Market | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -20.418659,
+        84.513687
+      ],
+      "position": [
+        -2026.39624,
+        -2029.967163,
+        -302.676697
+      ],
+      "name": "Apts",
+      "description": "CT | from CT Spawn | run+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -27.190342,
+        -151.018829
+      ],
+      "position": [
+        1422.96875,
+        34.830574,
+        -167.96875
+      ],
+      "name": "Deep Stairs",
+      "description": "T | from T Spawn | walk+jump",
+      "grenade": {
+        "run": 10,
+        "run_speed": true,
         "jump": true
       }
     }
@@ -442133,6 +442974,197 @@
         "jump": true,
         "strength": 0.5
       }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -19.724064,
+        -10.645207
+      ],
+      "position": [
+        -1180.171143,
+        -876.03125,
+        -415.96875
+      ],
+      "name": "Vent",
+      "description": "T | from T Spawn | crouch+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      },
+      "duck": true
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -5.23865,
+        -55.160313
+      ],
+      "position": [
+        -436.859985,
+        -1652.687622,
+        -415.96875
+      ],
+      "name": "T Red",
+      "description": "T | from Under Silo | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -19.508615,
+        9.87886
+      ],
+      "position": [
+        -247.074219,
+        -2016.682861,
+        -415.96875
+      ],
+      "name": "A Main",
+      "description": "T | from Under Silo | run | bounce",
+      "grenade": {
+        "run": 12
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -1.627657,
+        107.368484
+      ],
+      "position": [
+        251.968018,
+        -463.702759,
+        -415.96875
+      ],
+      "name": "Ramp",
+      "description": "T | from Trophy | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        1.686859,
+        -134.530319
+      ],
+      "position": [
+        1507.751831,
+        -1152.739258,
+        -415.972046
+      ],
+      "name": "T Red",
+      "description": "CT | from CT Red | run",
+      "grenade": {
+        "run": 12
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -8.553168,
+        131.843216
+      ],
+      "position": [
+        251.968475,
+        -352.282166,
+        -415.96875
+      ],
+      "name": "Ramp",
+      "description": "T | from Trophy | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -0.808095,
+        143.429062
+      ],
+      "position": [
+        361.69635,
+        -1679.972168,
+        -737.49823
+      ],
+      "name": "Decon Cross",
+      "description": "T | from Back Vents | run | bounce",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -18.496649,
+        0.319676
+      ],
+      "position": [
+        -1350.725708,
+        -931.940735,
+        -415.968597
+      ],
+      "name": "Lockers",
+      "description": "T | from T Spawn | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        5.72898,
+        -59.947685
+      ],
+      "position": [
+        402.87262,
+        12.149245,
+        -639.96875
+      ],
+      "name": "Double Doors",
+      "description": "CT | from B Ramp | run",
+      "grenade": {
+        "run": 8
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -18.905231,
+        -18.063774
+      ],
+      "position": [
+        -1568.030884,
+        -1072.059448,
+        -416.128754
+      ],
+      "name": "Outside Main",
+      "description": "T | from T Spawn | jump",
+      "grenade": {
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -6.732337,
+        28.163092
+      ],
+      "position": [
+        -137.984314,
+        -2167.973877,
+        -415.96875
+      ],
+      "name": "Lockers",
+      "description": "T | from Under Silo | run+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
     }
   ],
   "de_palais": [
@@ -448995,6 +450027,431 @@
       "description": "CT | from CT Spawn",
       "grenade": {
         "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -50.167793,
+        88.092766
+      ],
+      "position": [
+        -2143.96875,
+        -1003.96875,
+        -12.679459
+      ],
+      "name": "Plat",
+      "description": "T | from Outside A | crouch+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      },
+      "duck": true
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -18.383251,
+        -96.737968
+      ],
+      "position": [
+        746.665894,
+        437.645203,
+        128.651535
+      ],
+      "name": "T Upper",
+      "description": "CT | from B Site | walk",
+      "grenade": {
+        "run": 8,
+        "run_speed": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -9.165452,
+        106.193649
+      ],
+      "position": [
+        1255.96875,
+        -1479.96875,
+        17.038788
+      ],
+      "name": "CT Alley",
+      "description": "T | from Ruins | run+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -30.041077,
+        -108.799324
+      ],
+      "position": [
+        -192,
+        1696,
+        24.765549
+      ],
+      "name": "Bottom Mid #1",
+      "description": "CT | from CT Spawn 1 | walk+jump",
+      "grenade": {
+        "run": 2,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.543274,
+        -105.25795
+      ],
+      "position": [
+        -352,
+        1728,
+        27.644173
+      ],
+      "name": "Bottom Mid #3",
+      "description": "CT | from CT Spawn 3 | walk+jump",
+      "grenade": {
+        "run": 2,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.162729,
+        -106.963852
+      ],
+      "position": [
+        -256.000183,
+        1727.635254,
+        24.927467
+      ],
+      "name": "Bottom Mid #2",
+      "description": "CT | from CT Spawn 2 | walk+jump",
+      "grenade": {
+        "run": 2,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.037676,
+        -103.017082
+      ],
+      "position": [
+        -448,
+        1728,
+        29.338501
+      ],
+      "name": "Bottom Mid #4",
+      "description": "CT | from CT Spawn 4 | walk+jump",
+      "grenade": {
+        "run": 2,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -30.877075,
+        -101.814423
+      ],
+      "position": [
+        -512,
+        1696,
+        24.755035
+      ],
+      "name": "Bottom Mid #5",
+      "description": "CT | from CT Spawn 5 | walk+jump",
+      "grenade": {
+        "run": 2,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -39.058064,
+        99.831001
+      ],
+      "position": [
+        -632.028015,
+        -2098.379395,
+        -154.54512
+      ],
+      "name": "CT",
+      "description": "T | from T Spawn | run+jump",
+      "grenade": {
+        "run": 10,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -28.662354,
+        92.407135
+      ],
+      "position": [
+        -392,
+        -2224,
+        -163.255676
+      ],
+      "name": "Top Mid #2",
+      "description": "T | from T Spawn 2 | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -39.577961,
+        88.653549
+      ],
+      "position": [
+        -520,
+        -2224,
+        -163.255676
+      ],
+      "name": "Top Mid #1",
+      "description": "T | from T Spawn 1 | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -34.70969,
+        88.59771
+      ],
+      "position": [
+        -584.049683,
+        -2288,
+        -162.797562
+      ],
+      "name": "Top Mid #3",
+      "description": "T | from T Spawn 3 | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -30.368622,
+        92.056854
+      ],
+      "position": [
+        -456,
+        -2288,
+        -163.255676
+      ],
+      "name": "Top Mid #4",
+      "description": "T | from T Spawn 4 | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -31.985836,
+        94.438652
+      ],
+      "position": [
+        -328,
+        -2288,
+        -163.255676
+      ],
+      "name": "Top Mid #5",
+      "description": "T | from T Spawn 5 | W+jump",
+      "grenade": {
+        "run": 0,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -21.871952,
+        -49.701855
+      ],
+      "position": [
+        -285.521973,
+        1771.969116,
+        26.438599
+      ],
+      "name": "B Doors",
+      "description": "CT | from CT Spawn | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -17.048941,
+        -51.153271
+      ],
+      "position": [
+        -192,
+        1696,
+        24.633125
+      ],
+      "name": "B Doors #1",
+      "description": "CT | from CT Spawn 1 | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -22.758865,
+        -49.389374
+      ],
+      "position": [
+        -256.000183,
+        1727.635254,
+        24.820511
+      ],
+      "name": "B Doors #2",
+      "description": "CT | from CT Spawn 2 | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -28.141815,
+        -46.456024
+      ],
+      "position": [
+        -352,
+        1728,
+        27.54837
+      ],
+      "name": "B Doors #3",
+      "description": "CT | from CT Spawn 3 | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -15.165672,
+        -49.06406
+      ],
+      "position": [
+        -448,
+        1728,
+        29.239128
+      ],
+      "name": "B Doors #4",
+      "description": "CT | from CT Spawn 4 | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -15.33771,
+        -46.838409
+      ],
+      "position": [
+        -512,
+        1696,
+        24.682266
+      ],
+      "name": "B Doors #5",
+      "description": "CT | from CT Spawn 5 | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -26.948748,
+        -101.701866
+      ],
+      "position": [
+        -511.999878,
+        1696,
+        24.682266
+      ],
+      "name": "Bottom Mid #5 (Alt)",
+      "description": "CT | from CT Spawn 5 | walk+jump",
+      "grenade": {
+        "run": 2,
+        "run_speed": true,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -30.559977,
+        -130.427902
+      ],
+      "position": [
+        -286.041382,
+        1771.966675,
+        26.471771
+      ],
+      "name": "Donut Tunnel",
+      "description": "CT | from CT Spawn | walk+jump (mid)",
+      "grenade": {
+        "run": 10,
+        "run_speed": true,
+        "jump": true,
+        "strength": 0.5
+      }
+    },
+    {
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -27.562582,
+        -127.480522
+      ],
+      "position": [
+        -410.054962,
+        1771.968994,
+        32.033813
+      ],
+      "name": "Donut Tunnel",
+      "description": "CT | from CT Spawn | walk+jump (mid)",
+      "grenade": {
+        "run": 10,
+        "run_speed": true,
+        "jump": true,
+        "strength": 0.5
       }
     }
   ]
