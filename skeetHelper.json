@@ -44239,6 +44239,60 @@
       "grenade": {
         "run": 6
       }
+    },
+    {
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -4.81,
+        -137.76
+      ],
+      "position": [
+        -164.94,
+        2155.75,
+        -121.68
+      ],
+      "name": "Catwalk",
+      "description": "CT | from CT Mid | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -7.79,
+        -135.5
+      ],
+      "position": [
+        -220.61,
+        2129.18,
+        -121.55
+      ],
+      "name": "Catwalk",
+      "description": "CT | from CT Mid | run+jump",
+      "grenade": {
+        "run": 12,
+        "jump": true
+      }
+    },
+    {
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -4.83,
+        -138.81
+      ],
+      "position": [
+        -10.37,
+        2265.49,
+        -123.76
+      ],
+      "name": "XBox",
+      "description": "CT | from CT Mid | walk",
+      "grenade": {
+        "run": 10,
+        "run_speed": true
+      }
     }
   ],
   "de_assembly": [
