@@ -41125,7 +41125,7 @@
       "name": "Window",
       "description": "T/CT | from T Spawn | run+jump",
       "grenade": {
-        "run": 10,
+        "run": 30,
         "jump": true
       }
     },
@@ -42097,7 +42097,7 @@
       "name": "B Doors",
       "description": "T/CT | from T Spawn | run+jump",
       "grenade": {
-        "run": 10,
+        "run": 30,
         "jump": true
       }
     },
@@ -62537,7 +62537,7 @@
         [
           70.13145446777344,
           495.41534423828125,
-          0.00000762939453125
+          7.62939453125e-06
         ]
       ],
       "viewangles": [
@@ -263622,7 +263622,7 @@
       "name": "Apts",
       "description": "CT | from CT Spawn | run+jump",
       "grenade": {
-        "run": 10,
+        "run": 15,
         "jump": true
       }
     },
@@ -263773,24 +263773,6 @@
       "description": "CT | from Behind Triple"
     },
     {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
-        -45.47982,
-        -164.376617
-      ],
-      "position": [
-        1135.997314,
-        32.00264,
-        -164.788452
-      ],
-      "name": "Window",
-      "description": "T | from T Spawn 7 | run+jump",
-      "grenade": {
-        "run": 10,
-        "jump": true
-      }
-    },
-    {
       "weapon": "weapon_molotov",
       "viewangles": [
         -8.552298,
@@ -263825,24 +263807,6 @@
       }
     },
     {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
-        -27.582813,
-        -171.1586
-      ],
-      "position": [
-        1135.99585,
-        -256,
-        -164.836365
-      ],
-      "name": "Window",
-      "description": "T | from T Spawn 10 | run+jump",
-      "grenade": {
-        "run": 10,
-        "jump": true
-      }
-    },
-    {
       "weapon": "weapon_hegrenade",
       "viewangles": [
         -13.902299,
@@ -263871,24 +263835,6 @@
       "description": "T | from Top Mid Boxes | run",
       "grenade": {
         "run": 8
-      }
-    },
-    {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
-        -42.432495,
-        -166.298752
-      ],
-      "position": [
-        1136.049194,
-        -63.972839,
-        -164.699768
-      ],
-      "name": "Window",
-      "description": "T | from T Spawn 8 | run+jump",
-      "grenade": {
-        "run": 10,
-        "jump": true
       }
     },
     {
@@ -264100,24 +264046,6 @@
       "description": "T | from Ramp"
     },
     {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
-        -46.432678,
-        -170.927353
-      ],
-      "position": [
-        1216.000122,
-        -307.000244,
-        -164.814453
-      ],
-      "name": "Window",
-      "description": "T | from T Spawn 6 | run+jump",
-      "grenade": {
-        "run": 10,
-        "jump": true
-      }
-    },
-    {
       "weapon": "weapon_molotov",
       "viewangles": [
         6.269036,
@@ -264133,24 +264061,6 @@
       "grenade": {
         "jump": true,
         "strength": 0.5
-      }
-    },
-    {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
-        -42.8787,
-        -168.192429
-      ],
-      "position": [
-        1136.052612,
-        -160.017456,
-        -164.667618
-      ],
-      "name": "Window",
-      "description": "T | from T Spawn 9 | run+jump",
-      "grenade": {
-        "run": 10,
-        "jump": true
       }
     },
     {
@@ -266210,7 +266120,7 @@
       "name": "B Window",
       "description": "T | from Side Alley1 | run+jump",
       "grenade": {
-        "run": 10,
+        "run": 13,
         "jump": true
       }
     },
@@ -266613,7 +266523,7 @@
       "name": "Market Door",
       "description": "T | from Side Alley | run+jump",
       "grenade": {
-        "run": 6,
+        "run": 14,
         "jump": true
       }
     },
@@ -268270,37 +268180,6 @@
         "run": 6,
         "jump": true
       }
-    },
-    {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
-        -9.636003,
-        -173.790039
-      ],
-      "position": [
-        1296,
-        32,
-        -167.96875
-      ],
-      "name": "Window #2",
-      "description": "T | from T Spawn 2",
-      "grenade": {
-        "jump": true
-      }
-    },
-    {
-      "weapon": "weapon_smokegrenade",
-      "viewangles": [
-        2.662,
-        177.471954
-      ],
-      "position": [
-        1216,
-        -16,
-        -165.776901
-      ],
-      "name": "Window #3",
-      "description": "T | from T Spawn 3"
     },
     {
       "weapon": "weapon_smokegrenade",
@@ -277590,7 +277469,7 @@
         [
           -847.479248046875,
           1962.764404296875,
-          -0.00000762939453125
+          -7.62939453125e-06
         ]
       ],
       "viewangles": [
@@ -279662,7 +279541,7 @@
         [
           -842.322998046875,
           1534.5760498046875,
-          0.00000762939453125
+          7.62939453125e-06
         ]
       ],
       "viewangles": [
@@ -280020,7 +279899,7 @@
         [
           -822.0772705078125,
           1260.2489013671875,
-          0.000003814697265625
+          3.814697265625e-06
         ]
       ],
       "viewangles": [
